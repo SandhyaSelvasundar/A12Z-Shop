@@ -1,4 +1,4 @@
-# A12Z Shop
+# [A12Z Shop](https://a12z-shop.onrender.com/)
 
 A MERN stack web application implementing basic CRUD functionality with a responsive UI.
 
@@ -33,7 +33,7 @@ A MERN stack web application implementing basic CRUD functionality with a respon
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/username/A12Z-Shop.git
+   git clone https://github.com/SandhyaSelvasundar/A12Z-Shop.git
    cd A12Z-Shop
    ```
 
